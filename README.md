@@ -1,70 +1,22 @@
-<h1 align="center">Vincenzo Martemucci</h1>
-<h3 align="center">Technical Support & Data Engineering · SQL · Python · AI-assisted tooling</h3>
+# Vincenzo Martemucci
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/vincenzo-m-9197a553/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-</p>
+**BI & Analytics Engineer · SQL · Power BI / DAX · ETL Validation · Python**
 
----
+Based in the Atlanta area (US citizen, originally from **Puglia, Italy**).
 
-## About
+I build and validate the reporting layer businesses rely on: SQL data models, Power BI dashboards and DAX measures, ETL validation, and production monitoring with Datadog and REST APIs.
 
-Tier 3 support and data professional. I find root causes with SQL, logs and APIs, and build Python and LLM tools on the side.
+Former international classical opera tenor (2008–2019), performing across Italy, Germany, Spain, Turkey, and Hungary ([IMDb](https://www.imdb.com/name/nm10434088/)).
 
-## Experience
+## Core Stack
 
-**Senior Support Analyst · MTech Systems** · May 2025 – present
-- Tier 3 escalation point, coordinating diagnostics across Product, Engineering and QA
-- Standardized troubleshooting workflows and diagnostic templates, reducing resolution variance across analysts
-- Wrote internal documentation and training materials for the support team
+SQL · Power BI & DAX · ETL Validation & Data Quality · Python · Datadog · REST APIs · Linux · Git
 
-**Report Developer II · Rev.io** · Jul 2024 – May 2025
-- Designed and maintained 50+ Power BI dashboards and data models for executive reporting
-- Cut report development turnaround by 55% through SQL optimization and workflow changes
-- Set up Datadog monitoring for proactive issue detection, reducing resolution time by 15%
+## Featured Repositories
 
-**Report Developer · Rev.io** · Dec 2022 – Jul 2024
-- Tier 2 escalation point for client reporting requests, meeting SLAs
-- Built custom client reports and flagged SLA risks early
+- [**sql-etl-validation-toolkit**](https://github.com/raimondoDiSangro/sql-etl-validation-toolkit): SQL & Python data-quality validation suite for ETL pipelines and BI reporting layers.
+- [**powerbi-dax-data-quality**](https://github.com/raimondoDiSangro/powerbi-dax-data-quality): Star-schema Power BI DAX measure library with automated data-quality checks (TMDL + DAX).
 
-**Application Support Specialist · InformData** · Jul 2022 – Dec 2022
-- Supported API-based integrations and diagnosed multi-database issues with SQL and logs; cut resolution time by 30%
+## Links
 
-Earlier: IT consulting in Italy.
-
-**Education:** B.Sc. Computer Science, University of Bari (2022) · Diploma in Opera Singing, Conservatorio "E.R. Duni", Matera (2013)
-
-**Certifications:** Claude Code in Action (Anthropic) · Supervised Learning with scikit-learn (DataCamp)
-
----
-
-## Featured projects
-
-| Project | What it does | Highlights | Stack |
-|---|---|---|---|
-| [**llm-news-rewriter**](https://github.com/raimondoDiSangro/llm-news-rewriter) | Scrapes a news site's most-read articles and rewrites them with an LLM | Config-driven; strict-JSON output with fallback parsing; falls back to the original article if the LLM call fails | Python · BeautifulSoup · Groq / Claude |
-| [**fake-news-detection**](https://github.com/raimondoDiSangro/fake-news-detection) | Classifies news articles as fake or real | TF-IDF + Logistic Regression at 0.984 accuracy on 8,980 held-out articles; documents a data-leakage caveat | Python · scikit-learn · NLP |
-| [**co2-emissions-predictor**](https://github.com/raimondoDiSangro/co2-emissions-predictor) | Predicts a car's CO₂ emissions and suggests similar cars | Random Forest tuned with GridSearchCV and 10-fold CV; K-Means recommendations; Tkinter GUI | Python · scikit-learn · pandas |
-| [**chess-cli-java**](https://github.com/raimondoDiSangro/chess-cli-java) | Terminal chess game in standard algebraic notation | 7-person Scrum team; 99 JUnit tests; CI and Docker | Java · Gradle · JUnit 5 |
-
-More: [hn-article-scraper](https://github.com/raimondoDiSangro/hn-article-scraper) · [pdf-text-analyzer](https://github.com/raimondoDiSangro/pdf-text-analyzer) · [heart-disease-prediction](https://github.com/raimondoDiSangro/heart-disease-prediction)
-
----
-
-## Skills
-
-**Data & reporting:** SQL · ETL validation · Power BI / DAX · dbt · Snowflake · pandas
-
-**Support & troubleshooting:** Root-cause analysis · Datadog · REST APIs · Escalation and runbook writing
-
-**Python & AI:** scikit-learn · spaCy · requests / BeautifulSoup · LLM APIs (Groq, Claude)
-
-**Engineering:** Git · GitHub Actions · Docker · Java · unit testing
-
----
-
-**Beyond code:** I'm a classically trained tenor. I spent a decade performing opera and concerts in Italy, Germany, Spain, Turkey and Hungary, including a *La Gioconda* run broadcast on Rai 5.
-
----
-
-<p align="center"><i>Based in the Atlanta area · Italian / English</i></p>
+[Website](https://vincenzomartemucci.tech) · [LinkedIn](https://www.linkedin.com/in/vincenzo-m-9197a553) · [About.me](https://about.me/vincenzomartemucci) · [Kaggle](https://www.kaggle.com/vincenzomartemucci) · [Gravatar](https://gravatar.com/vmartemucci) · [IMDb](https://www.imdb.com/name/nm10434088/)
