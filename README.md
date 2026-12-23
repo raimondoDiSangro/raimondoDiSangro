@@ -4,7 +4,7 @@
 
 Based in the Atlanta area (US citizen, originally from **Puglia, Italy**).
 
-I build, automate, and support production data and software systems — spanning SQL data models, Power BI/DAX reporting, ETL validation, Python/REST API tooling, applied AI & LLM workflows, and production reliability with Datadog.
+I build, automate, and support production data systems and technical workflows — spanning SQL data models, Power BI/DAX reporting, ETL validation, Python/REST API tooling, applied AI & LLM workflows, and production reliability with Datadog.
 
 Classical opera tenor with international stage credits across Europe (2008–2019), performing across Italy, Germany, Spain, Turkey, and Hungary ([IMDb](https://www.imdb.com/name/nm10434088/)).
 
