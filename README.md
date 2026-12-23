@@ -1,6 +1,6 @@
 # Vincenzo Martemucci
 
-**BI, Analytics & Software Engineer · Applied AI · SQL · Power BI / DAX · Python**
+**Analytics, Data & Production Support · Applied AI · SQL · Power BI / DAX · Python · C#**
 
 Based in the Atlanta area (US citizen, originally from **Puglia, Italy**).
 
@@ -10,8 +10,8 @@ Classical opera tenor with international stage credits across Europe (2008–201
 
 ## Core Stack
 
-- **Applied AI & LLM Tooling:** LLM workflows, AI-assisted engineering, automated content & data tooling
-- **Software Engineering:** Python, REST APIs, Linux, Git
+- **Applied AI & LLM Tooling:** LLM workflows, AI-assisted analytics and automation, automated content & data tooling
+- **Scripting, APIs & Tooling:** Python, C#, REST APIs, Linux, Git
 - **BI & Analytics:** SQL, Power BI / DAX, ETL Validation & Data Quality
 - **Production Reliability & Support:** Datadog monitoring, root-cause troubleshooting
 
